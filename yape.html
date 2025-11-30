@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprobante Yape</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+<div class="card">
+    <h2 class="title">¡Yapeaste!</h2>
+
+    <div class="amount">S/ <span>{{ data.monto }}</span></div>
+    <div class="name">{{ data.nombre }}</div>
+
+    <div class="datetime">
+        <span>📅 {{ data.fecha }}</span>
+        <span>⏰ {{ data.hora }}</span>
+    </div>
+
+    <div class="section-title">CÓDIGO DE SEGURIDAD</div>
+    <div class="security-code">
+        <div>5</div>
+        <div>5</div>
+        <div>4</div>
+    </div>
+
+    <div class="section-title">DATOS DE LA TRANSACCIÓN</div>
+
+    <div class="info">
+        <p><strong>Nro. de celular:</strong> {{ data.celular }}</p>
+        <p><strong>Destino:</strong> Yape</p>
+        <p><strong>Nro. de operación:</strong> {{ data.operacion }}</p>
+    </div>
+
+    <a href="/" style="text-decoration:none;">
+        <button class="btn">Nuevo Yapeo</button>
+    </a>
+</div>
+
+</body>
+</html>
